@@ -56,9 +56,7 @@ The repositories below are the specification homes we own. Each publishes a spec
 [Drops](https://bitcoinuniverseio.github.io/drops-protocol-docs/) ·
 [Ordex](https://bitcoinuniverseio.github.io/ordex/) ·
 [ChainBloom](https://bitcoinuniverseio.github.io/chainbloom/) ·
-[Witness Circles](https://bitcoinuniverseio.github.io/witness-circles/) ·
-[Tandem](https://bitcoinuniverseio.github.io/tandem/) ·
-[Patina](https://bitcoinuniverseio.github.io/patina/)
+[Witness Circles](https://bitcoinuniverseio.github.io/witness-circles/)
 
 ### Dogecoin
 
@@ -86,9 +84,6 @@ Protocols we index but do not author, including Ordinals, Bitcoin Stamps, DMT, B
 | [stampchain.io](https://github.com/bitcoinuniverseio/stampchain.io) | Stamps explorer and API |
 | [alkanes-rs](https://github.com/bitcoinuniverseio/alkanes-rs) | Alkanes metaprotocol implementation in Rust |
 | [index-witness-circles](https://github.com/bitcoinuniverseio/index-witness-circles) | Independent Witness Circles indexer |
-| [index-tandem](https://github.com/bitcoinuniverseio/index-tandem) | Tandem indexer, API, and signed agreement service |
-| [tandem-verifier-rs](https://github.com/bitcoinuniverseio/tandem-verifier-rs) | Independent Tandem verifier in Rust and PostgreSQL |
-| [index-patina](https://github.com/bitcoinuniverseio/index-patina) | Independent Patina indexer and read API |
 | [universe-ci-actions](https://github.com/bitcoinuniverseio/universe-ci-actions) | Shared GitHub Actions for Universe CI |
 | [docs-platform](https://github.com/bitcoinuniverseio/docs-platform) | The documentation portal, design system, content schemas, search, and release tooling |
 
